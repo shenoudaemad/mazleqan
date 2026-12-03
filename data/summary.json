@@ -1,0 +1,223 @@
+{
+ "crossings": 4447,
+ "crossings_level": 4221,
+ "crossings_ped": 226,
+ "network_km": 5209.3,
+ "stations": 683,
+ "near_station_300m": 891,
+ "nn_150": 2875,
+ "nn_300": 3257,
+ "blind_60": 161,
+ "blind_100": 182,
+ "blind_120": 194,
+ "multi_track": 1185,
+ "on_main": 1933,
+ "skew_lt60": 990,
+ "dense_settle": 351,
+ "per_km": 0.85,
+ "top200_stable": 0.85,
+ "govs": [
+  {
+   "gov": "Al Sharqia",
+   "crossings": 395,
+   "km": 355.1,
+   "per_km": 1.11,
+   "blind100": 11,
+   "near_station": 136
+  },
+  {
+   "gov": "Beheira",
+   "crossings": 376,
+   "km": 388.3,
+   "per_km": 0.97,
+   "blind100": 4,
+   "near_station": 64
+  },
+  {
+   "gov": "Monufia",
+   "crossings": 376,
+   "km": 202.0,
+   "per_km": 1.86,
+   "blind100": 3,
+   "near_station": 104
+  },
+  {
+   "gov": "Alexandria",
+   "crossings": 360,
+   "km": 225.0,
+   "per_km": 1.6,
+   "blind100": 30,
+   "near_station": 59
+  },
+  {
+   "gov": "Dakahlia",
+   "crossings": 315,
+   "km": 212.3,
+   "per_km": 1.48,
+   "blind100": 0,
+   "near_station": 109
+  },
+  {
+   "gov": "Gharbiyya",
+   "crossings": 280,
+   "km": 265.3,
+   "per_km": 1.06,
+   "blind100": 12,
+   "near_station": 90
+  },
+  {
+   "gov": "Qalyubia",
+   "crossings": 230,
+   "km": 183.2,
+   "per_km": 1.26,
+   "blind100": 0,
+   "near_station": 76
+  },
+  {
+   "gov": "Matrouh",
+   "crossings": 214,
+   "km": 543.3,
+   "per_km": 0.39,
+   "blind100": 0,
+   "near_station": 21
+  },
+  {
+   "gov": "Kafr el-Sheikh",
+   "crossings": 205,
+   "km": 135.1,
+   "per_km": 1.52,
+   "blind100": 3,
+   "near_station": 49
+  },
+  {
+   "gov": "Cairo",
+   "crossings": 189,
+   "km": 114.0,
+   "per_km": 1.66,
+   "blind100": 34,
+   "near_station": 9
+  },
+  {
+   "gov": "Ismailia",
+   "crossings": 187,
+   "km": 212.3,
+   "per_km": 0.88,
+   "blind100": 1,
+   "near_station": 43
+  },
+  {
+   "gov": "Luxor",
+   "crossings": 177,
+   "km": 113.8,
+   "per_km": 1.56,
+   "blind100": 5,
+   "near_station": 9
+  },
+  {
+   "gov": "Giza",
+   "crossings": 173,
+   "km": 519.1,
+   "per_km": 0.33,
+   "blind100": 3,
+   "near_station": 33
+  },
+  {
+   "gov": "Qena",
+   "crossings": 167,
+   "km": 162.5,
+   "per_km": 1.03,
+   "blind100": 6,
+   "near_station": 16
+  },
+  {
+   "gov": "Suez",
+   "crossings": 138,
+   "km": 203.4,
+   "per_km": 0.68,
+   "blind100": 6,
+   "near_station": 15
+  },
+  {
+   "gov": "Aswan",
+   "crossings": 107,
+   "km": 208.3,
+   "per_km": 0.51,
+   "blind100": 16,
+   "near_station": 11
+  },
+  {
+   "gov": "New Valley",
+   "crossings": 101,
+   "km": 514.2,
+   "per_km": 0.2,
+   "blind100": 8,
+   "near_station": 1
+  },
+  {
+   "gov": "Damietta",
+   "crossings": 98,
+   "km": 42.3,
+   "per_km": 2.32,
+   "blind100": 4,
+   "near_station": 13
+  },
+  {
+   "gov": "Asyut",
+   "crossings": 85,
+   "km": 118.0,
+   "per_km": 0.72,
+   "blind100": 33,
+   "near_station": 3
+  },
+  {
+   "gov": "Beni Suef",
+   "crossings": 68,
+   "km": 124.2,
+   "per_km": 0.55,
+   "blind100": 3,
+   "near_station": 5
+  },
+  {
+   "gov": "Sohag",
+   "crossings": 67,
+   "km": 112.6,
+   "per_km": 0.6,
+   "blind100": 0,
+   "near_station": 4
+  },
+  {
+   "gov": "Minya",
+   "crossings": 64,
+   "km": 133.0,
+   "per_km": 0.48,
+   "blind100": 0,
+   "near_station": 7
+  },
+  {
+   "gov": "Port Said",
+   "crossings": 30,
+   "km": 53.9,
+   "per_km": 0.56,
+   "blind100": 0,
+   "near_station": 0
+  },
+  {
+   "gov": "Faiyum",
+   "crossings": 28,
+   "km": 23.2,
+   "per_km": 1.21,
+   "blind100": 0,
+   "near_station": 14
+  },
+  {
+   "gov": "North Sinai",
+   "crossings": 17,
+   "km": 43.6,
+   "per_km": 0.39,
+   "blind100": 0,
+   "near_station": 0
+  }
+ ],
+ "sight_median": 1553.0,
+ "sight_p10": 760.0
+}
