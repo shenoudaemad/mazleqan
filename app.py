@@ -53,7 +53,7 @@ crdf=pd.DataFrame([{'date':e['date'],'killed':e['killed'],'injured':e['injured']
 lcs=[e for e in C if e['type']=='level_crossing' and e.get('near_km') is not None]
 hit=sum(1 for e in lcs if e['near_pct']>=90)
 HDR=f"""<div style="font-family:system-ui;padding:2px 0 10px">
-<div style="font-size:30px;font-weight:700;letter-spacing:-.5px">Mazlaq <span style="color:#b3121b">مزلقان</span></div>
+<div style="font-size:30px;font-weight:700;letter-spacing:-.5px">Mazleqan <span style="color:#b3121b">مزلقان</span></div>
 <div style="color:#4a5568;font-size:14px;max-width:980px">Egypt's railway crossing blindspot. {S['crossings']:,} level crossings and
 {S['network_km']:,.0f} km of main line rebuilt from open map data, because Egypt publishes no crossing inventory.
 Every crossing is profiled for sight, geometry, exposure and access redundancy.</div>
@@ -62,7 +62,7 @@ Every crossing is profiled for sight, geometry, exposure and access redundancy.<
  ('4,447','crossings mapped'),('0.85 /km','crossing density'),('891','within 300 m of a station'),
  ('65%','have another crossing within 150 m'),('182','too little sight at 100 km/h'),('71%','of line is single track')])}
 </div></div>"""
-with gr.Blocks(title='Mazlaq',theme=gr.themes.Soft()) as demo:
+with gr.Blocks(title='Mazleqan',theme=gr.themes.Soft()) as demo:
     gr.HTML(HDR)
     with gr.Tabs():
             with gr.Tab('National map'):
