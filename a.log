@@ -1,0 +1,2 @@
+/tmp/rail/repo/app.py:65: UserWarning: The parameters have been moved from the Blocks constructor to the launch() method in Gradio 6.0: theme. Please pass these parameters to launch() instead.
+  with gr.Blocks(title='Mazlaq',theme=gr.themes.Soft()) as demo:
