@@ -2,7 +2,7 @@
 
 **Egypt's railway crossing blindspot.** Egypt publishes no inventory of its level crossings. This rebuilds one from open map data — 4,447 crossings and 5,209 km of main line — profiles every crossing for sight, geometry, exposure and redundancy, and then tests the result against 95 years of the country's real rail crashes.
 
-![National map](docs/img/mazlaq_01_national_map.png)
+![National map](docs/img/mazleqan_01_national_map.png)
 
 ## Why the numbers can be trusted
 
